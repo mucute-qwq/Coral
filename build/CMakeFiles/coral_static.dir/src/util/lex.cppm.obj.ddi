@@ -1,0 +1,16 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles\\coral_static.dir\\src\\util\\lex.cppm.obj",
+      "provides": [
+        {
+          "is-interface": false,
+          "logical-name": "coral:util.lex",
+          "source-path": "C:/Users/mucute-qwq/VSCodeProjects/coral/src/util/lex.cppm"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

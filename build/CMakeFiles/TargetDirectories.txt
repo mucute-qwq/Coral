@@ -1,0 +1,5 @@
+C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral_static.dir
+C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral.dir
+C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/xclang_std.dir
+C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/edit_cache.dir
+C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/rebuild_cache.dir

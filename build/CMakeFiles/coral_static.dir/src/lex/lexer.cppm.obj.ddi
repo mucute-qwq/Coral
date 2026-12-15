@@ -1,0 +1,27 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles\\coral_static.dir\\src\\lex\\lexer.cppm.obj",
+      "provides": [
+        {
+          "is-interface": false,
+          "logical-name": "coral:lex.lexer",
+          "source-path": "C:/Users/mucute-qwq/VSCodeProjects/coral/src/lex/lexer.cppm"
+        }
+      ],
+      "requires": [
+        {
+          "logical-name": "std"
+        },
+        {
+          "logical-name": "std.compat"
+        },
+        {
+          "logical-name": "coral:token"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

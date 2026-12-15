@@ -1,0 +1,23 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles\\coral.dir\\src\\lex\\lexer.cpp.obj",
+      "requires": [
+        {
+          "logical-name": "coral:lex.lexer"
+        },
+        {
+          "logical-name": "coral:token"
+        },
+        {
+          "logical-name": "coral:util.lex"
+        },
+        {
+          "logical-name": "coral"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

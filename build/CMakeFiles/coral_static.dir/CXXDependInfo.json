@@ -1,0 +1,127 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "Clang",
+	"compiler-simulate-id" : "",
+	"config" : "",
+	"cxx-modules" : 
+	{
+		"CMakeFiles/coral_static.dir/src/cli/command.cppm.obj" : 
+		{
+			"bmi-only" : false,
+			"compile-features" : 
+			[
+				"cxx_std_26"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "src/cli",
+			"source" : "C:/Users/mucute-qwq/VSCodeProjects/coral/src/cli/command.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/coral_static.dir/src/coral.cppm.obj" : 
+		{
+			"bmi-only" : false,
+			"compile-features" : 
+			[
+				"cxx_std_26"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "src",
+			"source" : "C:/Users/mucute-qwq/VSCodeProjects/coral/src/coral.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/coral_static.dir/src/lex/lexer.cppm.obj" : 
+		{
+			"bmi-only" : false,
+			"compile-features" : 
+			[
+				"cxx_std_26"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "src/lex",
+			"source" : "C:/Users/mucute-qwq/VSCodeProjects/coral/src/lex/lexer.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/coral_static.dir/src/token/token.cppm.obj" : 
+		{
+			"bmi-only" : false,
+			"compile-features" : 
+			[
+				"cxx_std_26"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "src/token",
+			"source" : "C:/Users/mucute-qwq/VSCodeProjects/coral/src/token/token.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/coral_static.dir/src/token/token_kind.cppm.obj" : 
+		{
+			"bmi-only" : false,
+			"compile-features" : 
+			[
+				"cxx_std_26"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "src/token",
+			"source" : "C:/Users/mucute-qwq/VSCodeProjects/coral/src/token/token_kind.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/coral_static.dir/src/util/lex.cppm.obj" : 
+		{
+			"bmi-only" : false,
+			"compile-features" : 
+			[
+				"cxx_std_26"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "src/util",
+			"source" : "C:/Users/mucute-qwq/VSCodeProjects/coral/src/util/lex.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		}
+	},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build",
+	"dir-cur-src" : "C:/Users/mucute-qwq/VSCodeProjects/coral",
+	"dir-top-bld" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build",
+	"dir-top-src" : "C:/Users/mucute-qwq/VSCodeProjects/coral",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : 
+	[
+		"C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/xclang_std.dir"
+	],
+	"module-dir" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral_static.dir",
+	"sources" : {}
+}

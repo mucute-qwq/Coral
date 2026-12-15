@@ -1,0 +1,3 @@
+-fmodule-file="std=CMakeFiles/xclang_std.dir/std.pcm"
+-fmodule-file="coral:cli.command=CMakeFiles/coral_static.dir/coral-cli.command.pcm"
+-fmodule-file="coral=CMakeFiles/coral_static.dir/coral.pcm"

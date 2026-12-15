@@ -1,0 +1,3 @@
+C:/Users/mucute-qwq/VSCodeProjects/coral/build/_deps/xclang-subbuild/CMakeFiles/xclang-populate.dir
+C:/Users/mucute-qwq/VSCodeProjects/coral/build/_deps/xclang-subbuild/CMakeFiles/edit_cache.dir
+C:/Users/mucute-qwq/VSCodeProjects/coral/build/_deps/xclang-subbuild/CMakeFiles/rebuild_cache.dir

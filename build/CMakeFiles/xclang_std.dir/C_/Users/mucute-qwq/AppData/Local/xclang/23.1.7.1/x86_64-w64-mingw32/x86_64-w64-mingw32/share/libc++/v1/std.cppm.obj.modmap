@@ -1,0 +1,2 @@
+-x c++-module
+-fmodule-output="CMakeFiles/xclang_std.dir/std.pcm"

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/_deps/xclang-subbuild/CMakeFiles/xclang-populate"
+		},
+		{
+			"file" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/_deps/xclang-subbuild/CMakeFiles/xclang-populate.rule"
+		},
+		{
+			"file" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/_deps/xclang-subbuild/CMakeFiles/xclang-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/_deps/xclang-subbuild/xclang-populate-prefix/src/xclang-populate-stamp/xclang-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/_deps/xclang-subbuild/xclang-populate-prefix/src/xclang-populate-stamp/xclang-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/_deps/xclang-subbuild/xclang-populate-prefix/src/xclang-populate-stamp/xclang-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/_deps/xclang-subbuild/xclang-populate-prefix/src/xclang-populate-stamp/xclang-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/_deps/xclang-subbuild/xclang-populate-prefix/src/xclang-populate-stamp/xclang-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/_deps/xclang-subbuild/xclang-populate-prefix/src/xclang-populate-stamp/xclang-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/_deps/xclang-subbuild/xclang-populate-prefix/src/xclang-populate-stamp/xclang-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/_deps/xclang-subbuild/xclang-populate-prefix/src/xclang-populate-stamp/xclang-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"xclang-populate"
+		],
+		"name" : "xclang-populate"
+	}
+}

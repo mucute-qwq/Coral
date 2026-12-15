@@ -1,0 +1,7 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/coral.dir/src/cli/command.cpp.obj: dyndep | CMakeFiles/xclang_std.dir/std.pcm CMakeFiles/coral_static.dir/coral-cli.command.pcm CMakeFiles/coral_static.dir/coral-lex.lexer.pcm CMakeFiles/coral_static.dir/coral-token.pcm CMakeFiles/coral_static.dir/coral.pcm
+
+build CMakeFiles/coral.dir/src/coral.cpp.obj: dyndep | CMakeFiles/xclang_std.dir/std.pcm CMakeFiles/coral_static.dir/coral-cli.command.pcm CMakeFiles/coral_static.dir/coral.pcm
+
+build CMakeFiles/coral.dir/src/lex/lexer.cpp.obj: dyndep | CMakeFiles/coral_static.dir/coral-lex.lexer.pcm CMakeFiles/coral_static.dir/coral-token.pcm CMakeFiles/coral_static.dir/coral-util.lex.pcm CMakeFiles/coral_static.dir/coral.pcm
+

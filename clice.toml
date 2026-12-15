@@ -1,0 +1,11 @@
+poll_seconds = 30
+
+[workers]
+foreground = 16
+background = "auto"
+max = "auto"
+background_delay_ms = 1000
+
+[[rules]]
+append = []
+remove = []

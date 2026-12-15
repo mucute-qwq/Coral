@@ -1,0 +1,102 @@
+{
+	"modules" : 
+	{
+		"coral" : 
+		{
+			"bmi" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral_static.dir/coral.pcm",
+			"is-private" : false
+		},
+		"coral:cli.command" : 
+		{
+			"bmi" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral_static.dir/coral-cli.command.pcm",
+			"is-private" : false
+		},
+		"coral:lex.lexer" : 
+		{
+			"bmi" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral_static.dir/coral-lex.lexer.pcm",
+			"is-private" : false
+		},
+		"coral:token" : 
+		{
+			"bmi" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral_static.dir/coral-token.pcm",
+			"is-private" : false
+		},
+		"coral:token.kind" : 
+		{
+			"bmi" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral_static.dir/coral-token.kind.pcm",
+			"is-private" : false
+		},
+		"coral:util.lex" : 
+		{
+			"bmi" : "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral_static.dir/coral-util.lex.pcm",
+			"is-private" : false
+		}
+	},
+	"references" : 
+	{
+		"coral" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/coral_static.dir/coral.pcm"
+		},
+		"coral:cli.command" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/coral_static.dir/coral-cli.command.pcm"
+		},
+		"coral:lex.lexer" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/coral_static.dir/coral-lex.lexer.pcm"
+		},
+		"coral:token" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/coral_static.dir/coral-token.pcm"
+		},
+		"coral:token.kind" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/coral_static.dir/coral-token.kind.pcm"
+		},
+		"coral:util.lex" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/coral_static.dir/coral-util.lex.pcm"
+		},
+		"std" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/xclang_std.dir/std.pcm"
+		},
+		"std.compat" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/xclang_std.dir/std.compat.pcm"
+		}
+	},
+	"usages" : 
+	{
+		"coral:cli.command" : 
+		[
+			"std"
+		],
+		"coral:lex.lexer" : 
+		[
+			"coral:token",
+			"coral:token.kind",
+			"std",
+			"std.compat"
+		],
+		"coral:token" : 
+		[
+			"coral:token.kind",
+			"std",
+			"std.compat"
+		],
+		"std.compat" : 
+		[
+			"std"
+		]
+	}
+}

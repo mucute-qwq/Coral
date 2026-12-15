@@ -1,0 +1,68 @@
+[
+{
+  "directory": "C:/Users/mucute-qwq/VSCodeProjects/coral/build",
+  "command": "C:\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\bin\\clang++.exe -std=c++26 @CMakeFiles\\coral_static.dir\\src\\cli\\command.cppm.obj.modmap -o CMakeFiles\\coral_static.dir\\src\\cli\\command.cppm.obj -c C:\\Users\\mucute-qwq\\VSCodeProjects\\coral\\src\\cli\\command.cppm",
+  "file": "C:/Users/mucute-qwq/VSCodeProjects/coral/src/cli/command.cppm",
+  "output": "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral_static.dir/src/cli/command.cppm.obj"
+},
+{
+  "directory": "C:/Users/mucute-qwq/VSCodeProjects/coral/build",
+  "command": "C:\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\bin\\clang++.exe -std=c++26 @CMakeFiles\\coral_static.dir\\src\\coral.cppm.obj.modmap -o CMakeFiles\\coral_static.dir\\src\\coral.cppm.obj -c C:\\Users\\mucute-qwq\\VSCodeProjects\\coral\\src\\coral.cppm",
+  "file": "C:/Users/mucute-qwq/VSCodeProjects/coral/src/coral.cppm",
+  "output": "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral_static.dir/src/coral.cppm.obj"
+},
+{
+  "directory": "C:/Users/mucute-qwq/VSCodeProjects/coral/build",
+  "command": "C:\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\bin\\clang++.exe -std=c++26 @CMakeFiles\\coral_static.dir\\src\\lex\\lexer.cppm.obj.modmap -o CMakeFiles\\coral_static.dir\\src\\lex\\lexer.cppm.obj -c C:\\Users\\mucute-qwq\\VSCodeProjects\\coral\\src\\lex\\lexer.cppm",
+  "file": "C:/Users/mucute-qwq/VSCodeProjects/coral/src/lex/lexer.cppm",
+  "output": "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral_static.dir/src/lex/lexer.cppm.obj"
+},
+{
+  "directory": "C:/Users/mucute-qwq/VSCodeProjects/coral/build",
+  "command": "C:\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\bin\\clang++.exe -std=c++26 @CMakeFiles\\coral_static.dir\\src\\token\\token.cppm.obj.modmap -o CMakeFiles\\coral_static.dir\\src\\token\\token.cppm.obj -c C:\\Users\\mucute-qwq\\VSCodeProjects\\coral\\src\\token\\token.cppm",
+  "file": "C:/Users/mucute-qwq/VSCodeProjects/coral/src/token/token.cppm",
+  "output": "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral_static.dir/src/token/token.cppm.obj"
+},
+{
+  "directory": "C:/Users/mucute-qwq/VSCodeProjects/coral/build",
+  "command": "C:\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\bin\\clang++.exe -std=c++26 @CMakeFiles\\coral_static.dir\\src\\token\\token_kind.cppm.obj.modmap -o CMakeFiles\\coral_static.dir\\src\\token\\token_kind.cppm.obj -c C:\\Users\\mucute-qwq\\VSCodeProjects\\coral\\src\\token\\token_kind.cppm",
+  "file": "C:/Users/mucute-qwq/VSCodeProjects/coral/src/token/token_kind.cppm",
+  "output": "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral_static.dir/src/token/token_kind.cppm.obj"
+},
+{
+  "directory": "C:/Users/mucute-qwq/VSCodeProjects/coral/build",
+  "command": "C:\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\bin\\clang++.exe -std=c++26 @CMakeFiles\\coral_static.dir\\src\\util\\lex.cppm.obj.modmap -o CMakeFiles\\coral_static.dir\\src\\util\\lex.cppm.obj -c C:\\Users\\mucute-qwq\\VSCodeProjects\\coral\\src\\util\\lex.cppm",
+  "file": "C:/Users/mucute-qwq/VSCodeProjects/coral/src/util/lex.cppm",
+  "output": "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral_static.dir/src/util/lex.cppm.obj"
+},
+{
+  "directory": "C:/Users/mucute-qwq/VSCodeProjects/coral/build",
+  "command": "C:\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\bin\\clang++.exe -std=c++26 @CMakeFiles\\coral.dir\\src\\cli\\command.cpp.obj.modmap -o CMakeFiles\\coral.dir\\src\\cli\\command.cpp.obj -c C:\\Users\\mucute-qwq\\VSCodeProjects\\coral\\src\\cli\\command.cpp",
+  "file": "C:/Users/mucute-qwq/VSCodeProjects/coral/src/cli/command.cpp",
+  "output": "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral.dir/src/cli/command.cpp.obj"
+},
+{
+  "directory": "C:/Users/mucute-qwq/VSCodeProjects/coral/build",
+  "command": "C:\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\bin\\clang++.exe -std=c++26 @CMakeFiles\\coral.dir\\src\\coral.cpp.obj.modmap -o CMakeFiles\\coral.dir\\src\\coral.cpp.obj -c C:\\Users\\mucute-qwq\\VSCodeProjects\\coral\\src\\coral.cpp",
+  "file": "C:/Users/mucute-qwq/VSCodeProjects/coral/src/coral.cpp",
+  "output": "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral.dir/src/coral.cpp.obj"
+},
+{
+  "directory": "C:/Users/mucute-qwq/VSCodeProjects/coral/build",
+  "command": "C:\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\bin\\clang++.exe -std=c++26 @CMakeFiles\\coral.dir\\src\\lex\\lexer.cpp.obj.modmap -o CMakeFiles\\coral.dir\\src\\lex\\lexer.cpp.obj -c C:\\Users\\mucute-qwq\\VSCodeProjects\\coral\\src\\lex\\lexer.cpp",
+  "file": "C:/Users/mucute-qwq/VSCodeProjects/coral/src/lex/lexer.cpp",
+  "output": "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/coral.dir/src/lex/lexer.cpp.obj"
+},
+{
+  "directory": "C:/Users/mucute-qwq/VSCodeProjects/coral/build",
+  "command": "C:\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\bin\\clang++.exe -isystem C:/Users/mucute-qwq/AppData/Local/xclang/23.1.7.1/x86_64-w64-mingw32/x86_64-w64-mingw32/share/libc++/v1 -std=c++26 -Wno-reserved-module-identifier -Wno-reserved-user-defined-literal @CMakeFiles\\xclang_std.dir\\C_\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\x86_64-w64-mingw32\\share\\libc++\\v1\\std.cppm.obj.modmap -o CMakeFiles\\xclang_std.dir\\C_\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\x86_64-w64-mingw32\\share\\libc++\\v1\\std.cppm.obj -c C:\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\x86_64-w64-mingw32\\share\\libc++\\v1\\std.cppm",
+  "file": "C:/Users/mucute-qwq/AppData/Local/xclang/23.1.7.1/x86_64-w64-mingw32/x86_64-w64-mingw32/share/libc++/v1/std.cppm",
+  "output": "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/xclang_std.dir/C_/Users/mucute-qwq/AppData/Local/xclang/23.1.7.1/x86_64-w64-mingw32/x86_64-w64-mingw32/share/libc++/v1/std.cppm.obj"
+},
+{
+  "directory": "C:/Users/mucute-qwq/VSCodeProjects/coral/build",
+  "command": "C:\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\bin\\clang++.exe -isystem C:/Users/mucute-qwq/AppData/Local/xclang/23.1.7.1/x86_64-w64-mingw32/x86_64-w64-mingw32/share/libc++/v1 -std=c++26 -Wno-reserved-module-identifier -Wno-reserved-user-defined-literal @CMakeFiles\\xclang_std.dir\\C_\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\x86_64-w64-mingw32\\share\\libc++\\v1\\std.compat.cppm.obj.modmap -o CMakeFiles\\xclang_std.dir\\C_\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\x86_64-w64-mingw32\\share\\libc++\\v1\\std.compat.cppm.obj -c C:\\Users\\mucute-qwq\\AppData\\Local\\xclang\\23.1.7.1\\x86_64-w64-mingw32\\x86_64-w64-mingw32\\share\\libc++\\v1\\std.compat.cppm",
+  "file": "C:/Users/mucute-qwq/AppData/Local/xclang/23.1.7.1/x86_64-w64-mingw32/x86_64-w64-mingw32/share/libc++/v1/std.compat.cppm",
+  "output": "C:/Users/mucute-qwq/VSCodeProjects/coral/build/CMakeFiles/xclang_std.dir/C_/Users/mucute-qwq/AppData/Local/xclang/23.1.7.1/x86_64-w64-mingw32/x86_64-w64-mingw32/share/libc++/v1/std.compat.cppm.obj"
+}
+]

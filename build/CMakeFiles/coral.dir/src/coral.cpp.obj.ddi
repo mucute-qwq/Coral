@@ -1,0 +1,20 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles\\coral.dir\\src\\coral.cpp.obj",
+      "requires": [
+        {
+          "logical-name": "std"
+        },
+        {
+          "logical-name": "coral:cli.command"
+        },
+        {
+          "logical-name": "coral"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

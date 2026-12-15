@@ -1,0 +1,26 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles\\coral.dir\\src\\cli\\command.cpp.obj",
+      "requires": [
+        {
+          "logical-name": "std"
+        },
+        {
+          "logical-name": "coral:cli.command"
+        },
+        {
+          "logical-name": "coral:lex.lexer"
+        },
+        {
+          "logical-name": "coral:token"
+        },
+        {
+          "logical-name": "coral"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

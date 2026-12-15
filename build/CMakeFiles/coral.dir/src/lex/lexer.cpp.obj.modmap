@@ -1,0 +1,7 @@
+-fmodule-file="coral:lex.lexer=CMakeFiles/coral_static.dir/coral-lex.lexer.pcm"
+-fmodule-file="coral:token=CMakeFiles/coral_static.dir/coral-token.pcm"
+-fmodule-file="coral:util.lex=CMakeFiles/coral_static.dir/coral-util.lex.pcm"
+-fmodule-file="coral=CMakeFiles/coral_static.dir/coral.pcm"
+-fmodule-file="coral:token.kind=CMakeFiles/coral_static.dir/coral-token.kind.pcm"
+-fmodule-file="std=CMakeFiles/xclang_std.dir/std.pcm"
+-fmodule-file="std.compat=CMakeFiles/xclang_std.dir/std.compat.pcm"

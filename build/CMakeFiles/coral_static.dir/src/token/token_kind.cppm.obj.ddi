@@ -1,0 +1,16 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles\\coral_static.dir\\src\\token\\token_kind.cppm.obj",
+      "provides": [
+        {
+          "is-interface": false,
+          "logical-name": "coral:token.kind",
+          "source-path": "C:/Users/mucute-qwq/VSCodeProjects/coral/src/token/token_kind.cppm"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}
