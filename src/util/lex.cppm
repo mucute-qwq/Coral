@@ -1,15 +1,11 @@
 module coral:util.lex;
 
-namespace coral {
+namespace coral::util {
 
-namespace util {
+constexpr auto isNewLine(const char ch) -> bool { return ch == '\r' || ch == '\n'; }
 
-constexpr bool isNewLine(const char ch) { return ch == '\r' || ch == '\n'; }
-
-constexpr bool isWhitespace(const char ch) {
+constexpr auto isWhitespace(const char ch) -> bool {
   return isNewLine(ch) || ch == ' ' || ch == '\t' || ch == '\v';
 };
 
-} // namespace util
-
-} // namespace parserx
+} // namespace coral::util

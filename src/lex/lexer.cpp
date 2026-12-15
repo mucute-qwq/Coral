@@ -3,13 +3,13 @@ import :lex.lexer;
 import :token;
 import :util.lex;
 
-namespace coral {
-namespace lex {
+
+namespace coral::lex {
 
 using namespace token;
 using namespace util;
 
-constexpr char Lexer::at(uint32_t posOffset) {
+constexpr auto Lexer::at(uint32_t posOffset) -> char {
   uint32_t targetPos = pos_ + posOffset;
   return targetPos >= length_ ? '\0' : source_.at(targetPos);
 }
@@ -22,7 +22,7 @@ constexpr void Lexer::advance() {
   ++pos_;
 }
 
-std::vector<Token> Lexer::tokenize() {
+auto Lexer::tokenize() -> std::vector<Token> {
   std::vector<Token> tokens{};
 
   Token token = next();
@@ -33,7 +33,7 @@ std::vector<Token> Lexer::tokenize() {
   return tokens;
 }
 
-Token Lexer::next() {
+auto Lexer::next() -> Token {
   if (pos_ < length_) {
     skipWhitespaces();
   }
@@ -47,5 +47,4 @@ void Lexer::skipWhitespaces() {
   }
 }
 
-} // namespace lex
-} // namespace parserx
+} // namespace coral::lex

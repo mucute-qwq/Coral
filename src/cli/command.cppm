@@ -1,8 +1,7 @@
 module coral:cli.command;
 import std;
 
-namespace coral {
-namespace cli {
+namespace coral::cli {
 
 class Command {
 private:
@@ -12,10 +11,9 @@ public:
   explicit constexpr Command(const std::vector<std::string_view> &arguments)
       : arguments_(arguments) {}
 
-  int run();
+  auto run() -> int;
 
-  constexpr const std::vector<std::string_view> &arguments() { return arguments_; };
+  constexpr auto arguments() -> const std::vector<std::string_view> & { return arguments_; };
 };
 
-} // namespace cli
-} // namespace parserx
+} // namespace coral::cli

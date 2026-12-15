@@ -1,10 +1,16 @@
 poll_seconds = 30
 
 [workers]
-foreground = 16
-background = "auto"
-max = "auto"
-background_delay_ms = 1000
+background = 16
+
+[inlay_hints]
+single_letter_names = true
+
+[code_completion]
+bundle_overloads = false
+
+[semantic_tokens]
+lexical = true
 
 [[rules]]
 append = []

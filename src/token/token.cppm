@@ -4,8 +4,7 @@ import std;
 import std.compat;
 import :token.kind;
 
-namespace coral {
-namespace token {
+namespace coral::token {
 
 class Token {
 private:
@@ -18,11 +17,10 @@ public:
                   int32_t pos = 0)
       : kind_(kind), content_(content), pos_(pos) {};
 
-  constexpr kind::TokenKind kind() { return kind_; };
-  constexpr std::string_view content() { return content_; }
-  constexpr int32_t pos() { return pos_; }
-  constexpr int32_t length() { return content_.size(); }
+  constexpr auto kind() -> kind::TokenKind { return kind_; };
+  constexpr auto content() -> std::string_view { return content_; }
+  constexpr auto pos() -> int32_t { return pos_; }
+  constexpr auto length() -> int32_t { return content_.size(); }
 };
 
-} // namespace token
-} // namespace parserx
+} // namespace coral::token

@@ -5,10 +5,9 @@ import :cli.command;
 import :lex.lexer;
 import :token;
 
-namespace coral {
-namespace cli {
+namespace coral::cli {
 
-std::string readSource() {
+auto readSource() -> std::string {
   std::filesystem::path sourcePath = "../source.js";
   if (!std::filesystem::exists(sourcePath)) {
     std::println("file {} not found", sourcePath.string());
@@ -18,11 +17,12 @@ std::string readSource() {
   std::ifstream stream(sourcePath, std::ios::binary);
   std::string content;
 
-  char buffer[4096];
+  std::array<char, 4096> buffer;
   std::streamsize readCount;
   do {
-    readCount = stream.read(buffer, 4096).gcount();
-    content.append(buffer, readCount);
+
+    readCount = stream.read(buffer.data(), 4096).gcount();
+    content.append(buffer.data(), readCount);
   } while (readCount > 0);
   return content;
 }
@@ -35,10 +35,9 @@ void parseSource() {
   std::println("{}", source);
 }
 
-int Command::run() {
+auto Command::run() -> int {
   parseSource();
   return 0;
 }
 
-} // namespace cli
-} // namespace parserx
+} // namespace coral::cli

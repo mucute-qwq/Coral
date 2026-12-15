@@ -1,10 +1,7 @@
 module coral:token.kind;
 
-namespace coral {
 
-namespace token {
-
-namespace kind {
+namespace coral::token::kind {
 
 struct TokenKind {
   bool isEof = false;
@@ -16,8 +13,4 @@ struct TokenKind {
 
 constexpr TokenKind Eof{.isEof = true};
 
-} // namespace kind
-
-} // namespace token
-
-} // namespace parserx
+} // namespace coral::token::kind
