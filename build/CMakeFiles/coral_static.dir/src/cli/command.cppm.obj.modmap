@@ -1,3 +1,0 @@
--x c++-module
--fmodule-output="CMakeFiles/coral_static.dir/coral-cli.command.pcm"
--fmodule-file="std=CMakeFiles/xclang_std.dir/std.pcm"

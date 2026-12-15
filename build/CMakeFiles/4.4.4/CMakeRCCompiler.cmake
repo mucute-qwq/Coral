@@ -1,6 +1,0 @@
-set(CMAKE_RC_COMPILER "C:/Users/mucute-qwq/AppData/Local/xclang/23.1.7.1/x86_64-w64-mingw32/bin/llvm-windres.exe")
-set(CMAKE_RC_COMPILER_ARG1 "")
-set(CMAKE_RC_COMPILER_LOADED 1)
-set(CMAKE_RC_SOURCE_FILE_EXTENSIONS rc;RC)
-set(CMAKE_RC_OUTPUT_EXTENSION .res)
-set(CMAKE_RC_COMPILER_ENV_VAR "RC")
