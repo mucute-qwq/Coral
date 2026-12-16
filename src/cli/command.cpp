@@ -8,7 +8,7 @@ import :token;
 namespace coral::cli {
 
 auto readSource() -> std::string {
-  std::filesystem::path sourcePath = "../source.js";
+  std::filesystem::path sourcePath = "../source.co";
   if (!std::filesystem::exists(sourcePath)) {
     std::println("file {} not found", sourcePath.string());
     return "";
@@ -30,9 +30,14 @@ auto readSource() -> std::string {
 void parseSource() {
   std::string source = readSource();
   lex::Lexer tokenizer(source);
-  std::vector<token::Token> toknes = tokenizer.tokenize();
+  std::vector<token::Token> toknes = tokenizer.lex();
 
-  std::println("{}", source);
+  std::string content;
+  for (auto token : toknes) {
+    content.append(token.to_string()).append("\n");
+  }
+  content.pop_back();
+  std::println("{}", content);
 }
 
 auto Command::run() -> int {

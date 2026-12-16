@@ -4,34 +4,33 @@ import std;
 import std.compat;
 import :token;
 
-
 namespace coral::lex {
 
 class Lexer {
 private:
   std::string_view source_;
-  uint32_t pos_;
-  uint32_t length_;
-  token::Token eofToken_;
+  uint32_t pos_ = 0;
+  uint32_t prevPos_ = 0;
+  std::vector<token::Token> tokens_{};
+  bool isPushed_ = false;
 
   constexpr auto at(uint32_t posOffset = 0) -> char;
-  constexpr void advance();
-
-  void skipWhitespaces();
+  void advance();
+  auto slice() -> std::string_view;
+  void pushToken(token::kind::TokenKind kind, bool force = false);
+  void skipWhitespace();
+  void lexIdentifierOrKeyword();
+  void lexLiteral();
+  void lexOperator();
 
 public:
-  explicit constexpr Lexer(std::string_view source, uint32_t pos = -1,
-                  uint32_t length = -1)
-      : source_(source), pos_(pos >= 0 ? pos : 0),
-        length_(length >= 0 ? length : source.size()),
-        eofToken_(token::Token(token::kind::Eof, "", length_)) {}
+  explicit constexpr Lexer(std::string_view source) : source_(source) {}
 
-  auto tokenize() -> std::vector<token::Token>;
-  auto next() -> token::Token;
+  auto lex() -> std::vector<token::Token>;
 
   constexpr auto source() -> std::string_view { return source_; };
   constexpr auto pos() -> uint32_t { return pos_; }
-  constexpr auto length() -> uint32_t { return length_; }
+  constexpr auto prevPos() -> uint32_t { return prevPos_; }
 };
 
 } // namespace coral::lex

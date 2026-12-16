@@ -1,2 +1,2 @@
-# coral
+# Coral
 The Coral Programming Language.

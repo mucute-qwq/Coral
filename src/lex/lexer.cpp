@@ -1,50 +1,122 @@
+module;
+#include <algorithm>
 module coral;
 import :lex.lexer;
 import :token;
 import :util.lex;
 
-
 namespace coral::lex {
 
 using namespace token;
+using namespace token::kind;
 using namespace util;
 
 constexpr auto Lexer::at(uint32_t posOffset) -> char {
   uint32_t targetPos = pos_ + posOffset;
-  return targetPos >= length_ ? '\0' : source_.at(targetPos);
+  return targetPos >= source_.size() ? '\0' : source_.at(targetPos);
 }
 
-constexpr void Lexer::advance() {
-  if (pos_ + 1 > length_) {
+void Lexer::advance() {
+  if (pos_ > source_.size()) {
     return;
   }
 
   ++pos_;
 }
 
-auto Lexer::tokenize() -> std::vector<Token> {
-  std::vector<Token> tokens{};
-
-  Token token = next();
-  while (!token.kind().isEof) {
-    tokens.emplace_back(token);
-    token = next();
-  }
-  return tokens;
+auto Lexer::slice() -> std::string_view {
+  return source_.subview(prevPos_, pos_ - prevPos_);
 }
 
-auto Lexer::next() -> Token {
-  if (pos_ < length_) {
-    skipWhitespaces();
+void Lexer::pushToken(TokenKind kind, bool force) {
+  if (prevPos_ == pos_ && !force) {
+    return;
   }
 
-  return eofToken_;
+  Token token{kind, slice(), prevPos_};
+  tokens_.emplace_back(token);
+  isPushed_ = true;
+  prevPos_ = pos_;
 }
 
-void Lexer::skipWhitespaces() {
+auto Lexer::lex() -> std::vector<Token> {
+  tokens_.clear();
+
+  while (pos_ <= source_.size()) {
+    isPushed_ = false;
+
+    skipWhitespace();
+    lexOperator();
+    lexLiteral();
+    lexIdentifierOrKeyword();
+
+    if (!isPushed_) {
+      advance();
+    }
+  }
+
+  pushToken(Eof);
+  return {tokens_};
+}
+
+void Lexer::skipWhitespace() {
   while (isWhitespace(at())) {
     advance();
   }
+  prevPos_ = pos_;
+}
+
+void Lexer::lexIdentifierOrKeyword() {
+  if (isPushed_ || !isLetter(at())) {
+    return;
+  }
+
+  while (isLetter(at()) || isDigit(at())) {
+    advance();
+  }
+
+  std::string_view content = slice();
+  if (isKeyword(content)) {
+    pushToken(Keyword);
+    return;
+  }
+
+  pushToken(Identifier);
+}
+
+void Lexer::lexLiteral() {
+  if (isPushed_ || !isDigit(at())) {
+    return;
+  }
+
+  if (at() == '0' && at(1) == 'x' && isHexDigit(at(2))) {
+    pos_ += 3;
+    while (isHexDigit(at())) {
+      advance();
+    }
+
+    pushToken(Literal);
+    return;
+  }
+
+  while (isDigit(at())) {
+    advance();
+  }
+
+  pushToken(Literal);
+}
+
+void Lexer::lexOperator() {
+  if (isPushed_ || !isOperator(source_.subview(pos_, 1))) {
+    return;
+  }
+
+  ++pos_;
+  while (isOperator(slice())) {
+    advance();
+  }
+
+  pushToken(Operator);
 }
 
 } // namespace coral::lex
