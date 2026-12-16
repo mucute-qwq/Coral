@@ -13,7 +13,7 @@ public:
 
   auto run() -> int;
 
-  constexpr auto arguments() -> std::span<std::string_view> & { return arguments_; };
+  constexpr auto arguments() -> std::span<std::string_view> { return arguments_; };
 };
 
 } // namespace coral::cli

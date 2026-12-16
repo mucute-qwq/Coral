@@ -23,13 +23,11 @@ constexpr auto isHexDigit(const char ch) -> bool {
 }
 
 constexpr auto isKeyword(std::string_view content) -> bool {
-  return std::ranges::find(token::kind::Keywords, content) !=
-         token::kind::Keywords.end();
+  return token::kind::Keywords.contains(content);
 }
 
 constexpr auto isOperator(std::string_view content) -> bool {
-  return std::ranges::find(token::kind::Operators, content) !=
-         token::kind::Operators.end();
+  return token::kind::Operators.contains(content);
 }
 
 } // namespace coral::util

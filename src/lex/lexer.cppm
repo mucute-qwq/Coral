@@ -16,7 +16,7 @@ private:
 
   constexpr auto at(uint32_t posOffset = 0) -> char;
   void advance();
-  auto slice() -> std::string_view;
+  constexpr auto slice() -> std::string_view;
   void pushToken(token::kind::TokenKind kind, bool force = false);
   void skipWhitespace();
   void lexIdentifierOrKeyword();

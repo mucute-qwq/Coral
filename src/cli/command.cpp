@@ -2,42 +2,33 @@ module coral;
 
 import std;
 import :cli.command;
+import :ast.ast_nodes;
 import :lex.lexer;
+import :parse.parser;
+import :util.io;
 import :token;
 
 namespace coral::cli {
 
-auto readSource() -> std::string {
-  std::filesystem::path sourcePath = "../source.co";
-  if (!std::filesystem::exists(sourcePath)) {
-    std::println("file {} not found", sourcePath.string());
-    return "";
+void parseSource() {
+  std::optional<std::string> sourceContent = util::readFile("../source.co");
+  if (!sourceContent.has_value()) {
+    std::println("cannot read source file");
+    return;
   }
 
-  std::ifstream stream(sourcePath, std::ios::binary);
-  std::string content;
-
-  std::array<char, 4096> buffer;
-  std::streamsize readCount;
-  do {
-
-    readCount = stream.read(buffer.data(), 4096).gcount();
-    content.append(buffer.data(), readCount);
-  } while (readCount > 0);
-  return content;
-}
-
-void parseSource() {
-  std::string source = readSource();
-  lex::Lexer tokenizer(source);
+  lex::Lexer tokenizer(sourceContent.value());
   std::vector<token::Token> toknes = tokenizer.lex();
 
-  std::string content;
+  std::string lexContent;
   for (auto token : toknes) {
-    content.append(token.to_string()).append("\n");
+    lexContent.append(token.to_string()).append("\n");
   }
-  content.pop_back();
-  std::println("{}", content);
+  lexContent.pop_back();
+  util::writeFile("../lex.txt", lexContent);
+
+  parse::Parser parser(toknes);
+  // ast::Source source = parser.parse();
 }
 
 auto Command::run() -> int {

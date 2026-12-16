@@ -1,2 +1,4 @@
-let a = 10;
-const b = 10;
+let a : i32 = 10;
+func fn() -> i32 {
+    return 0;
+}

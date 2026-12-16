@@ -1,5 +1,3 @@
-module;
-#include <algorithm>
 module coral;
 import :lex.lexer;
 import :token;
@@ -24,7 +22,7 @@ void Lexer::advance() {
   ++pos_;
 }
 
-auto Lexer::slice() -> std::string_view {
+constexpr auto Lexer::slice() -> std::string_view {
   return source_.subview(prevPos_, pos_ - prevPos_);
 }
 
@@ -40,8 +38,6 @@ void Lexer::pushToken(TokenKind kind, bool force) {
 }
 
 auto Lexer::lex() -> std::vector<Token> {
-  tokens_.clear();
-
   while (pos_ <= source_.size()) {
     isPushed_ = false;
 
@@ -56,7 +52,7 @@ auto Lexer::lex() -> std::vector<Token> {
   }
 
   pushToken(Eof);
-  return {tokens_};
+  return std::move(tokens_);
 }
 
 void Lexer::skipWhitespace() {
@@ -111,10 +107,11 @@ void Lexer::lexOperator() {
     return;
   }
 
-  ++pos_;
-  while (isOperator(slice())) {
+  // Longest match principle
+  std::string content;
+  while (isOperator(content += at())) {
     advance();
-  }
+  };
 
   pushToken(Operator);
 }
