@@ -1,10 +1,12 @@
 module coral:util.io;
 
 import std;
+import std.compat;
 
 namespace coral::util {
 
-auto readFile(std::filesystem::path filePath) -> std::optional<std::string> {
+auto readFile(const std::filesystem::path &filePath)
+    -> std::optional<std::string> {
   if (!std::filesystem::exists(filePath)) {
     return {};
   }
@@ -22,9 +24,11 @@ auto readFile(std::filesystem::path filePath) -> std::optional<std::string> {
   return content;
 }
 
-auto writeFile(std::filesystem::path filePath, std::string content) {
+auto writeFile(const std::filesystem::path &filePath,
+               std::string_view content) {
   std::ofstream stream(filePath, std::ios::binary | std::ios::trunc);
   stream << content;
+  stream.flush();
 }
 
 } // namespace coral::util

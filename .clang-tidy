@@ -1,2 +1,12 @@
+---
 Checks: >
-    modernize-*
+  -*,
+  bugprone-*,
+  modernize-*,
+  performance-*,
+  readability-*,
+  -readability-magic-numbers,
+  -bugprone-throwing-static-initialization,
+  -bugprone-easily-swappable-parameters,
+  -bugprone-exception-escape,
+  -modernize-use-nodiscard

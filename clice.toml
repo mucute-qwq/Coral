@@ -12,6 +12,9 @@ bundle_overloads = false
 [semantic_tokens]
 lexical = true
 
+[diagnostics]
+slow_clang_tidy_checks = true
+
 [[rules]]
 append = []
 remove = []
